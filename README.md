@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/ventures/agroevolution-logo.png" alt="AgroEvolution logo" width="240"></p>
+
 # AgroEvolution
 
 **Inputs on time and a buyer at harvest.**
@@ -68,3 +70,4 @@ AgroEvolution is one of the businesses of [Technophiles Conglomerate Africa](htt
 * Enquiries: contact@technophilesafrica.com
 * Founder: Perminus Nyangena, perminus@technophilesafrica.com
 * Phone and WhatsApp: +254 722 714 516
+<p align="center"><a href="https://technophilesafrica.com"><img src="https://raw.githubusercontent.com/Technophiles-Conglomerate-Africa/TechnophilesGroup/main/src/assets/technophiles_official_logo.png" alt="Technophiles Conglomerate Africa logo" width="260"></a></p>
